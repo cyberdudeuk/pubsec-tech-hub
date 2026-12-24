@@ -235,10 +235,19 @@ def check_actions_pinned(s):
     return bad
 
 
+MOVED = re.compile(r"https://cyberdudeuk\.github\.io/(?:dam-capability-playbooks|dam-policy-explorer|dcat-ap-uk|dsit-aoc-2026|github-repos-asset-catalogue)\b")
+
+
+def check_moved_projects(state):
+    """Links to projects that moved to gds-dtx on 9 December 2026 use the new address: GitHub does not redirect Pages sites."""
+    return sorted({f"old address of a moved project: {u}" for u in MOVED.findall(state["html"] + json.dumps(state["data"]))})
+
+
 CHECKS = [check_no_emails, check_retired_names, check_no_crown_marks, check_sources_https, check_citations_known, check_no_ratings,
           check_maturity_vocab, check_listings_complete, check_requirements_traced, check_register_complete, check_issue_forms,
           check_directories_linked, check_ecosystem_links_https, check_effort_stated, check_reduced_motion, check_size,
-          check_no_external_scripts, check_no_eval, check_json_ld, check_actions_pinned]
+          check_no_external_scripts, check_no_eval, check_json_ld, check_actions_pinned,
+          check_moved_projects]
 
 
 def load_state(root: Path = ROOT) -> dict:

@@ -8,7 +8,7 @@
   "related_identifiers": [
     {"identifier": "https://cyberdudeuk.github.io/pubsec-tech-hub/", "relation": "isDocumentedBy", "scheme": "url"},
     {"identifier": "https://cyberdudeuk.github.io/legacy-technology-observatory/", "relation": "isSupplementTo", "scheme": "url"},
-    {"identifier": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/", "relation": "isSupplementTo", "scheme": "url"}
+    {"identifier": "https://gds-dtx.github.io/github-repos-asset-catalogue/", "relation": "isSupplementTo", "scheme": "url"}
   ],
   "version": "1.0.0",
   "license": "mit"

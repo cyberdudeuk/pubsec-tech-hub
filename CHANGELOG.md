@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Links to the GitHub Repos Asset Catalogue use its new address at gds-dtx.github.io, where it moved on 9 December 2026. `check_moved_projects` fails on an old address.
+- Added `publiccode.yml`, so catalogues can read what this is and how it is licensed.
+
 ## 1.0.0 (24 November 2026)
 
 First release, rebuilt from the Figma Make prototype "GovTech Framework Development".
