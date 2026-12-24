@@ -10,7 +10,7 @@ It is one of three linked sites, each with one job:
 
 | Site | Job |
 |---|---|
-| [GitHub Repos Asset Catalogue](https://cyberdudeuk.github.io/github-repos-asset-catalogue/) | Code that exists: what you could reuse |
+| [GitHub Repos Asset Catalogue](https://gds-dtx.github.io/github-repos-asset-catalogue/) | Code that exists: what you could reuse |
 | [Legacy Technology Observatory](https://cyberdudeuk.github.io/legacy-technology-observatory/) | What is old and risky: what you need to replace |
 | **Public Sector Tech Hub** (this repository) | What public bodies make and run: what you can adopt |
 

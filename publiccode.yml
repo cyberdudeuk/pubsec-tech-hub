@@ -1,0 +1,31 @@
+# publiccode.yml: machine-readable description for public sector software catalogues.
+# Standard: https://yml.publiccode.tools  Drafted from the README and CITATION.cff.
+# legal.license restates the repository's own licence files; it changes no licence.
+# No email address is given: contact is by the contact form only.
+publiccodeYmlVersion: '0'
+name: Public Sector Tech Hub
+url: https://github.com/cyberdudeuk/pubsec-tech-hub
+landingURL: https://cyberdudeuk.github.io/pubsec-tech-hub/
+softwareVersion: 1.0.0
+releaseDate: '2026-11-24'
+platforms:
+- web
+categories:
+- knowledge-management
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: What UK public bodies make and run that you can adopt, with sources on every fact.
+    longDescription: 'An open app store of what UK public bodies make and run that others can adopt: each listing has an owner, licence, code, live service and sourced facts, with a weekly publiccode.yml harvest, directories and developer guidance. No ratings or reviews.'
+    documentation: https://cyberdudeuk.github.io/pubsec-tech-hub/
+legal:
+  license: MIT AND CC-BY-4.0
+maintenance:
+  type: community
+  contacts:
+  - name: Public Sector Tech Hub maintainers (contact form only)
+localisation:
+  localisationReady: false
+  availableLanguages:
+  - en

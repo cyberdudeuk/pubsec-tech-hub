@@ -16,7 +16,7 @@ FIX = Path(__file__).parent / "fixtures"
 def bad_state():
     s = copy.deepcopy(checks.load_state())
     d = s["data"]
-    s["html"] = s["html"].replace("</body>", '<p>Write to someone@example.gov.uk. Operated by the Central Digital and Data Office. Crown Copyright 2025</p>'
+    s["html"] = s["html"].replace("</body>", '<a href="https://cyberdudeuk.github.io/github-repos-asset-catalogue/">Old address</a><p>Write to someone@example.gov.uk. Operated by the Central Digital and Data Office. Crown Copyright 2025</p>'
                                   '<script src="https://example.com/x.js"></script><script>eval("1")</script><a data-form="9-missing.yml"></a></body>')
     s["html"] = s["html"].replace("prefers-reduced-motion", "prefers-x").replace('<script type="application/ld+json">', '<script type="application/ld+json">{')
     s["html"] = s["html"].replace("minutes a week", "minutes") + "x" * checks.MAX_BYTES
